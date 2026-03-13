@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Weather App</h1>
+
+    <div class="tab-container">
+      <div class="tab current-tab" data-userWeather>Your Weather</div>
+      <div class="tab" data-searchWeather>Search Weather</div>
+    </div>
+
+    <div class="weather-container">
+      <!-- Grant location container -->
+      <div class="grant-location-container">
+        <img src="./logo(1).png" width="80" height="80" loading="lazy" />
+        <h2>Grant Location Access</h2>
+        <p>Allow access to get weather information</p>
+        <button class="btn" data-grantAccess>Grant Access</button>
+      </div>
+
+      <!-- Search form -->
+      <form class="form-container" data-searchForm>
+        <input placeholder="Search for City..." data-searchInput />
+        <button class="btn" type="submit">
+          <img src="./search-i.jpg" width="20" height="20" alt="search icon" loading="lazy" />
+        </button>
+      </form>
+
+      <!-- Loading screen -->
+      <div class="loading-container" data-loading>
+        <img src="./Loading_icon.gif" width="150" height="150" alt="Loading..." loading="lazy" />
+        <h2>Loading...</h2>
+      </div>
+
+      <!-- Weather info -->
+      <div class="user-info-container">
+        <div class="name">
+          <p data-cityName></p>
+          <img data-countryIcon />
+        </div>
+        <p data-weatherDesc></p>
+        <img data-weatherIcon />
+        <p data-temp></p>
+
+        <div class="parameter-container">
+          <div class="parameter">
+            <img src="./wind.jpg" />
+            <p>Wind Speed</p>
+            <p data-windSpeed></p>
+          </div>
+          <div class="parameter">
+            <img src="./humidity.png" />
+            <p>Humidity</p>
+            <p data-humidity></p>
+          </div>
+          <div class="parameter">
+            <img src="./clouds.avif" />
+            <p>Cloudiness</p>
+            <p data-cloudiness></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

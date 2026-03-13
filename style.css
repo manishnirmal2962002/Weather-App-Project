@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .wrapper {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+  }
+  
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .tab-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .tab {
+    padding: 10px 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .tab:hover,
+  .tab.current-tab {
+    background: #ffffff;
+    color: #2a5298;
+  }
+  
+  .weather-container > * {
+    display: none;
+  }
+  
+  .grant-location-container.active,
+  .form-container.active,
+  .loading-container.active,
+  .user-info-container.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  .form-container {
+    margin-bottom: 1rem;
+  }
+  
+  input {
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    width: 200px;
+  }
+  
+  .btn {
+    background-color: #fff;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 1rem;
+    font-weight: bold;
+    color: #2a5298;
+    transition: 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: #2a5298;
+    color: #fff;
+  }
+  
+  .parameter-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+  }
+  
+  .parameter {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 1rem;
+    border-radius: 15px;
+    min-width: 100px;
+    text-align: center;
+  }
+  
+  .parameter img {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .name img {
+    width: 30px;
+    margin-left: 10px;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    } to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
